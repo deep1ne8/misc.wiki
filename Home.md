@@ -3,7 +3,7 @@
 AutoByte is a powerful PowerShell automation tool. This wiki provides guides, best practices, and detailed usage instructions.
 
 ## 📌 Getting Started
-- [Installation Guide](https://github.com/deep1ne8/misc/wiki/Installation)
+- [Installation Guide](https://github.com/deep1ne8/misc/wiki#installation-guide)
 - [Usage](https://github.com/deep1ne8/misc/wiki/Usage)
 
 🚀 **[Return to the GitHub Page](https://deep1ne8.github.io/misc/)**
