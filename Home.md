@@ -1,13 +1,34 @@
-1. **Home (Main Page)**  
-   ```markdown
-   # Welcome to the AutoByte Wiki!
-   AutoByte is a powerful PowerShell automation tool. This wiki provides guides, best practices, and detailed usage instructions.
+# Welcome to the AutoByte Wiki!
 
-   ## 📌 Getting Started
-   - [Installation Guide](https://github.com/deep1ne8/misc/wiki/Installation)
-   - [Usage](https://github.com/deep1ne8/misc/wiki/Usage)
-    ![AutoByte](https://github.com/user-attachments/assets/ce4b4f43-a2df-4ea7-9987-5d7034c7e040)
+AutoByte is a powerful PowerShell automation tool. This wiki provides guides, best practices, and detailed usage instructions.
 
+## 📌 Getting Started
+- [Installation Guide](https://github.com/deep1ne8/misc/wiki/Installation)
+- [Usage](https://github.com/deep1ne8/misc/wiki/Usage)
 
+🚀 **[Return to the GitHub Page](https://deep1ne8.github.io/misc/)**
 
-   🚀 **[Return to the GitHub Page](https://deep1ne8.github.io/misc/)**
+---
+
+# Installation Guide
+
+## 🔹 Install using Chocolatey
+```powershell
+choco install autobyte -y
+```
+
+## 🔹 Uninstall
+```powershell
+choco uninstall autobyte -y
+```
+
+---
+
+# How to Use AutoByte
+
+## Run AutoByte
+```powershell
+autobyte
+```
+
+![AutoByte](https://github.com/user-attachments/assets/0861df7f-2bcd-49cf-a812-12daf6a09aeb)
