@@ -11,13 +11,18 @@ AutoByte is a powerful PowerShell automation tool. This wiki provides guides, be
 ---
 
 # Installation Guide
+## Install Chocolatey
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
 
-## 🔹 Install using Chocolatey
+
+## 🔹 Install AutoByte
 ```powershell
 choco install autobyte -y
 ```
 
-## 🔹 Uninstall
+## 🔹 Uninstall AutoByte
 ```powershell
 choco uninstall autobyte -y
 ```
@@ -26,7 +31,7 @@ choco uninstall autobyte -y
 
 # How to Use AutoByte
 
-## Run AutoByte
+## Run AutoByte directly from PowerShell
 ```powershell
 autobyte
 ```
